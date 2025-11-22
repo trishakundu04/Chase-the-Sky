@@ -1,0 +1,118 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+
+body {
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  transition: background-image 1s ease-in-out;
+}
+
+.overlay {
+  background: rgba(0, 0, 0, 0.5);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  width: 90%;
+  max-width: 600px;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+}
+
+
+header {
+  margin-bottom: 20px;
+}
+
+.app-title {
+  font-size: 1.8rem;
+  margin-bottom: 5px;
+}
+
+#date-time {
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+
+
+.current-weather {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 15px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.current-weather h2 {
+  font-size: 1.4rem;
+  margin-bottom: 10px;
+}
+
+.weather-main {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+}
+
+.weather-icon {
+  width: 70px;
+  height: 70px;
+}
+
+.temperature {
+  font-size: 3rem;
+}
+
+.condition {
+  font-size: 1.2rem;
+  margin: 5px 0;
+}
+
+.details {
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+
+
+.forecast {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 15px;
+}
+
+.day {
+  background: rgba(255, 255, 255, 0.15);
+  padding: 15px;
+  border-radius: 12px;
+  text-align: center;
+  transition: transform 0.3s;
+}
+
+.day:hover {
+  transform: translateY(-5px);
+}
+
+.day img {
+  width: 50px;
+  height: 50px;
+  margin: 10px 0;
+}
+
+.day h3 {
+  font-size: 0.95rem;
+  margin-bottom: 5px;
+}
+
+.day p {
+  font-size: 0.9rem;
+}
